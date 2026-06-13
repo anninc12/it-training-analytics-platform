@@ -1,0 +1,280 @@
+/* ============================= */
+/* GLOBAL LAYOUT */
+/* ============================= */
+
+.block-container {
+    padding-top: 0.5rem !important;
+    background-color: #f8faff;
+}
+
+.main {
+    background: #f5f7fb;
+}
+
+/* ============================= */
+/* SIDEBAR BASE - WHITE PROFESSIONAL */
+/* ============================= */
+
+section[data-testid="stSidebar"] {
+    background-color: #ffffff !important;
+    padding-top: 0rem !important;
+    box-shadow: 4px 0 24px rgba(30, 58, 138, 0.08) !important;
+    border-right: 1px solid #e0e7ff !important;
+}
+
+/* Remove default nav */
+[data-testid="stSidebarNav"] {
+    display: none;
+}
+
+/* ============================= */
+/* SIDEBAR TITLE - ENHANCED */
+/* ============================= */
+
+[data-testid="stSidebar"] .stMarkdown h3 {
+    display: block !important;
+    align-items: center !important;
+    justify-content:center !important;
+
+    gap: 10px !important; /* space between icon + text */
+    white-space: nowrap !important;
+    color: #1e3a8a !important;
+    font-size: 1.6rem !important;
+    font-weight: 900 !important;
+
+    margin-bottom: 4px !important;
+    margin-top: -50px !important; /* ⬅️ MOVE MORE TOP */
+
+    letter-spacing: 0.3px !important;
+
+    background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%) !important;
+    -webkit-background-clip: text !important;
+    -webkit-text-fill-color: #1e3a8a !important;
+
+    text-shadow: 0 2px 4px rgba(30, 58, 138, 0.1) !important;
+}
+[data-testid="stSidebar"] .stMarkdown h3 span {
+    display: none !important;
+}
+
+[data-testid="stSidebar"] .stMarkdown p {
+    color: #64748b !important;
+    font-size: 0.9rem !important;
+    font-weight: 600 !important;
+
+    margin-bottom: 20px !important;
+    text-align: center !important;
+
+    letter-spacing: 0.3px !important;
+}
+
+/* ============================= */
+/* SIDEBAR BUTTONS - COLORFUL GRADIENTS */
+/* ============================= */
+
+section[data-testid="stSidebar"] .stButton {
+    margin-bottom: 10px !important;
+}
+
+section[data-testid="stSidebar"] .stButton button {
+    border-radius: 14px !important;
+    padding: 13px 16px !important;
+
+    font-size: 16px !important;
+    font-weight: 700 !important;
+
+    transition: all 0.3s ease !important;
+
+    width: 100% !important;
+    text-align: left !important;
+
+    position: relative !important;
+    overflow: hidden !important;
+
+    backdrop-filter: blur(6px) !important; /* 🔥 premium glass */
+}
+section[data-testid="stSidebar"] .stButton button::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 14px;
+    background: linear-gradient(120deg, rgba(255,255,255,0.25), transparent);
+    opacity: 0;
+    transition: 0.3s;
+}
+
+section[data-testid="stSidebar"] .stButton button:hover::after {
+    opacity: 1;
+}
+
+/* ACTIVE BUTTON (HOME) - RICH BLUE GRADIENT */
+section[data-testid="stSidebar"] .stButton button[kind="primary"] {
+    background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 50%, #3b82f6 100%) !important;
+    color: white !important;
+    border-left: 5px solid #60a5fa !important;
+    box-shadow: 0 4px 16px rgba(37, 99, 235, 0.35) !important;
+    transform: translateX(4px) !important;
+    border: none !important;
+}
+
+section[data-testid="stSidebar"] .stButton button[kind="primary"]::before {
+    margin-right: 10px !important;
+    font-size: 18px !important;
+}
+
+section[data-testid="stSidebar"] .stButton button[kind="secondary"] {
+    background: #f1f5f9 !important;
+    color: #334155 !important;
+    border: 1px solid #e2e8f0 !important;
+    box-shadow: none !important;
+}
+
+/* HOVER EFFECTS - ENHANCED */
+section[data-testid="stSidebar"] .stButton button:hover {
+    transform: translateX(8px) scale(1.03) !important;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2) !important;
+    filter: brightness(1.15) saturate(1.1) !important;
+}
+
+section[data-testid="stSidebar"] .stButton button[kind="primary"]:hover {
+    transform: translateX(8px) scale(1.03) !important;
+    box-shadow: 0 6px 24px rgba(37, 99, 235, 0.5) !important;
+}
+
+/* ============================= */
+/* LOGOUT BUTTON - INDUSTRY LEVEL */
+/* ============================= */
+
+section[data-testid="stSidebar"] .stElementContainer:last-of-type .stButton button {
+    background: linear-gradient(135deg, #ff4b4b 0%, #dc2626 100%) !important;
+    color: white !important;
+    border: none !important;
+    border-radius: 12px !important;
+    margin-top: 20px !important;
+    font-weight: 700 !important;
+    text-align: center !important;
+    justify-content: center !important;
+    box-shadow: 0 4px 12px rgba(220, 38, 38, 0.3) !important;
+    /* Reset any scale/transform from previous buttons */
+    transform: none !important;
+}
+
+/* Hover effect ONLY for Logout */
+section[data-testid="stSidebar"] .stElementContainer:last-of-type .stButton button:hover {
+    background: #b91c1c !important;
+    transform: translateY(-2px) !important;
+    box-shadow: 0 6px 15px rgba(220, 38, 38, 0.5) !important;
+}
+
+/* ============================= */
+/* PROFESSIONAL POLISH */
+/* ============================= */
+
+/* Smooth scrollbar */
+section[data-testid="stSidebar"]::-webkit-scrollbar {
+    width: 8px !important;
+}
+
+section[data-testid="stSidebar"]::-webkit-scrollbar-track {
+    background: #f1f5f9 !important;
+    border-radius: 10px !important;
+}
+
+section[data-testid="stSidebar"]::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, #3b82f6 0%, #2563eb 100%) !important;
+    border-radius: 10px !important;
+}
+
+section[data-testid="stSidebar"]::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(180deg, #2563eb 0%, #1e40af 100%) !important;
+}
+
+/* Smooth entrance animations */
+@keyframes slideInFromLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+section[data-testid="stSidebar"] .stButton {
+    animation: slideInFromLeft 0.4s cubic-bezier(0.4, 0, 0.2, 1) forwards !important;
+}
+
+section[data-testid="stSidebar"] .stButton:nth-child(1) { animation-delay: 0.05s !important; }
+section[data-testid="stSidebar"] .stButton:nth-child(2) { animation-delay: 0.1s !important; }
+section[data-testid="stSidebar"] .stButton:nth-child(3) { animation-delay: 0.15s !important; }
+section[data-testid="stSidebar"] .stButton:nth-child(4) { animation-delay: 0.2s !important; }
+section[data-testid="stSidebar"] .stButton:nth-child(5) { animation-delay: 0.25s !important; }
+section[data-testid="stSidebar"] .stButton:nth-child(6) { animation-delay: 0.3s !important; }
+
+/* Pulse effect on active button */
+@keyframes pulse {
+    0%, 100% {
+        box-shadow: 0 4px 16px rgba(37, 99, 235, 0.35);
+    }
+    50% {
+        box-shadow: 0 4px 24px rgba(37, 99, 235, 0.5);
+    }
+}
+
+section[data-testid="stSidebar"] .stButton button[kind="primary"] {
+    animation: pulse 2s infinite !important;
+}
+
+/* ============================= */
+/* SIDEBAR COLLAPSE BUTTON       */
+/* ============================= */
+
+[data-testid="stSidebar"] ~ * button[data-testid="collapsedControl"],
+[data-testid="stSidebar"] ~ * button[data-testid="baseButton-headerNoPadding"],
+[data-testid="stSidebarCollapseButton"] button,
+button[data-testid="collapsedControl"],
+button[data-testid="baseButton-headerNoPadding"],
+button[aria-label="Collapse sidebar"] {
+    visibility: visible !important;
+    position: fixed !important;
+    top: 14px !important;
+    left: 245px !important;
+    width: 36px !important;
+    height: 36px !important;
+    background: #ffffff !important;
+    border: 1.5px solid #e0e7ff !important;
+    border-radius: 8px !important;
+    box-shadow: 2px 2px 8px rgba(30,58,138,0.10) !important;
+    z-index: 999999 !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    overflow: visible !important;
+    opacity: 1 !important;
+    pointer-events: all !important;
+}
+
+[data-testid="stSidebar"] ~ * button[data-testid="collapsedControl"] *,
+button[data-testid="collapsedControl"] *,
+button[data-testid="baseButton-headerNoPadding"] *,
+[data-testid="stSidebarCollapseButton"] button *,
+button[aria-label="Collapse sidebar"] * {
+    display: none !important;
+    visibility: hidden !important;
+}
+
+[data-testid="stSidebar"] ~ * button[data-testid="collapsedControl"]::after,
+button[data-testid="collapsedControl"]::after,
+button[data-testid="baseButton-headerNoPadding"]::after,
+[data-testid="stSidebarCollapseButton"] button::after,
+button[aria-label="Collapse sidebar"]::after {
+    content: "«" !important;
+    font-size: 18px !important;
+    font-weight: 700 !important;
+    color: #475569 !important;
+    display: block !important;
+    visibility: visible !important;
+    position: relative !important;
+    z-index: 1 !important;
+}

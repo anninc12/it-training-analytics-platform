@@ -1,0 +1,11 @@
+performance_id,employee_id,training_id,pre_test_score,skill_level_before,confidence_level_before,post_test_score,skill_level_after,confidence_level_after,attendance_percentage,completion_status,tasks_completed_before,tasks_completed_after,avg_task_time_before,avg_task_time_after,quality_score_before,quality_score_after,error_rate_before,error_rate_after,project_complexity_before,project_complexity_after,satisfaction_score,feedback_comments,training_effectiveness,assessment_date,feedback_date
+7402,EMP7402,TR008,71,INTERMEDIATE,2,85,ADVANCED,3,68,DROPPED,5,10,5.9,4.4,68,76,10,2,LOW,MEDIUM,3,Great experience,NO,18-02-2025,26-02-2025
+5835,EMP5835,TR008,74,INTERMEDIATE,2,89,INTERMEDIATE,2,95,IN PROGRESS,5,9,5.8,4.5,58,72,,11,MEDIUM,HIGH,2,Average,NO,11-01-2025,18-01-2025
+2123,EMP2123,TR007,74,BEGINNER,1,86,,1,78,COMPLETED,8,10,5.7,4.3,67,79,14,7,LOW,LOW,5,Still learning,NO,05-02-2025,12-02-2025
+8789,EMP8789,TR001,60,INTERMEDIATE,3,70,ADVANCED,3,77,,5,,6.2,4.3,80,96,19,16,HIGH,HIGH,4,Average,NO,31-01-2025,10-02-2025
+305,EMP0305,TR001,38,INTERMEDIATE,3,51,ADVANCED,5,97,DROPPED,9,10,7,5.8,68,86,20,18,HIGH,HIGH,2,Too difficult,NO,21-01-2025,03-02-2025
+2532,EMP2532,TR005,58,BEGINNER,3,82,INTERMEDIATE,5,70,IN PROGRESS,5,6,6.7,6.1,71,78,20,16,MEDIUM,MEDIUM,5,Excellent trainer,NO,11-02-2025,16-02-2025
+2996,EMP2996,TR009,59,INTERMEDIATE,2,78,INTERMEDIATE,2,90,COMPLETED,,11,5.4,4.1,72,88,13,5,HIGH,HIGH,4,Good content,YES,18-02-2025,27-02-2025
+7660,EMP7660,TR009,69,BEGINNER,1,87,INTERMEDIATE,2,63,COMPLETED,4,6,5.5,4.6,69,87,20,10,HIGH,HIGH,3,Great experience,NO,21-01-2025,05-02-2025
+8225,EMP8225,,57,ADVANCED,1,86,ADVANCED,1,75,COMPLETED,6,10,5.8,5.1,50,64,13,4,LOW,LOW,2,Good improvement,NO,22-02-2025,28-02-2025
+4449,EMP4449,TR008,38,INTERMEDIATE,4,49,INTERMEDIATE,4,87,DROPPED,8,10,7.4,5.5,53,59,11,7,MEDIUM,HIGH,5,Too difficult,NO,24-02-2025,06-03-2025

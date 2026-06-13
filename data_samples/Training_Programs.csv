@@ -1,0 +1,10 @@
+training_id,training_name,training_type,difficulty_level,duration_days,trainer_name,start_date,end_date
+TR07402,Communication Skills,TECHNICAL,BEGINNER,14,Ms. Sarah,24-03-2025,07-04-2025
+TR05835,Frontend Development,TECHNICAL,BEGINNER,15,Ms. Priya,29-03-2025,13-04-2025
+TR02123,Team Building,SOFT SKILLS,ADVANCED,9,Ms. Kavya,28-01-2025,
+TR08789,Leadership Skills,SOFT SKILLS,BEGINNER,9,Ms. Sarah,30-06-2025,09-07-2025
+TR00305,Data Engineering,TECHNICAL,BEGINNER,13,Mr. Ravi,16-01-2025,29-01-2025
+TR02532,Project Management,TECHNICAL,ADVANCED,10,Dr. Smith,17-04-2025,27-04-2025
+TR02996,Agile Methodology,SOFT SKILLS,BEGINNER,10,Mr. Ravi,15-05-2025,25-05-2025
+TR07660,Data Engineering,TECHNICAL,,7,Ms. Anita,06-04-2025,13-04-2025
+TR08225,Agile Methodology,TECHNICAL,INTERMEDIATE,4,Dr. Smith,04-01-2025,08-01-2025
